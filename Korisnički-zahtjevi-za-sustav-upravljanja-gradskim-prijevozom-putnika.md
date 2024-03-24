@@ -162,3 +162,7 @@ Nema nefunkcionalnih zahtjeva za performanse softvera.
 Nema dodatnih nefunkcionalnih zahtjeva.
 
 # 5. Skice zaslona
+## 5.1. Skica zaslona za prijavu zaposlenika u sustav
+[![prijava](https://github.com/foivz/pi2024-zadace-acerkez22/assets/162826683/38235647-1013-4a35-9422-6f716ad85caa)](https://github.com/foivz/pi2024-zadace-acerkez22/assets/162826683/38235647-1013-4a35-9422-6f716ad85caa)
+## 5.2. Skica zaslona za prikaz i izmjenu voznog reda
+[![voznired](https://github.com/foivz/pi2024-zadace-acerkez22/assets/162826683/31ef7a53-2572-4f1c-9482-994d81cd2a75)](https://github.com/foivz/pi2024-zadace-acerkez22/assets/162826683/31ef7a53-2572-4f1c-9482-994d81cd2a75)
