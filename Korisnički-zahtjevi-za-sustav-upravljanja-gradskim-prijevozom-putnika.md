@@ -166,3 +166,5 @@ Nema dodatnih nefunkcionalnih zahtjeva.
 [![prijava](https://github.com/foivz/pi2024-zadace-acerkez22/assets/162826683/38235647-1013-4a35-9422-6f716ad85caa)](https://github.com/foivz/pi2024-zadace-acerkez22/assets/162826683/38235647-1013-4a35-9422-6f716ad85caa)
 ## 5.2. Skica zaslona za prikaz i izmjenu voznog reda
 [![voznired](https://github.com/foivz/pi2024-zadace-acerkez22/assets/162826683/31ef7a53-2572-4f1c-9482-994d81cd2a75)](https://github.com/foivz/pi2024-zadace-acerkez22/assets/162826683/31ef7a53-2572-4f1c-9482-994d81cd2a75)
+## 5.3. Skica zaslona za praćenje lokacije autobusa
+[![pracenje](https://github.com/foivz/pi2024-zadace-acerkez22/assets/162826683/a4c306eb-1a8e-43c4-b8c2-4fc93d96e7a5)](https://github.com/foivz/pi2024-zadace-acerkez22/assets/162826683/a4c306eb-1a8e-43c4-b8c2-4fc93d96e7a5)
