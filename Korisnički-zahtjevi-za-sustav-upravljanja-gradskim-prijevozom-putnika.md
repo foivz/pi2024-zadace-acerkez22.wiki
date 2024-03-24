@@ -1,1 +1,3 @@
-TEST
+# Specifikacija softverskih zahtjeva
+# za
+# a
