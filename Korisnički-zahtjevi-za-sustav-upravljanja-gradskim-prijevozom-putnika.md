@@ -7,3 +7,12 @@ Svrha ovog dokumenta je specifikacija korisničkih zahtjeva za softversko rješe
 Gradski autobusi Varaždin svakodnevno prevoze velik broj putnika koji se oslanjaju na njihove usluge, međutim, poslovanje se trenutno vodi na papiru što usporava poslovne procese. Radi poboljšanja poslovnih procesa i održavanja visoke kvalitete usluga prijevoza predlaže se izrada novog softverskog rješenja koje ćemo nazvati TranzitVZ. 
 
 TranzitVZ će potpuno digitalizirati poslovanje, što će ubrzati procese poput definiranja voznih linija i voznog reda, što se dosad provodilo na papiru. Također, sadržavati će sigurnosne funkcionalnosti poput lociranja autobusa i funkcionalnosti namijenjene putnicima, koje bi omogućile jednostavan pregled autobusnih linija, precizne informacije o vremenu polaska i dolaska autobusa, te olakšana kupnja karata što će ubrzati proces ukrcavanja zajedno s čitačem karata na ulazu u autobus, eliminirajući potrebu vozača autobusa da prodaje i očitava karte putnika.
+
+## 1.3. Definicije, akronimi i skraćenice
+* **Vozni park** - skup svih autobusa firme
+* **Vozni red** - popis koji sadrži vremena polaska i dolaska autobusa
+* **Vozna linija** - ruta kojom autobus ide do određenog odredišta
+
+## 1.4. Reference
+1. “830-1998 - IEEE Recommended Practice for Software Requirements Specifications.” IEEE, 1998.
+[Online]. Available: http://ieeexplore.ieee.org/servlet/opac?punumber=5841
