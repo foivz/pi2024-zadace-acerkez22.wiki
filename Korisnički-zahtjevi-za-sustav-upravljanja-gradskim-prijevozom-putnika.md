@@ -16,3 +16,6 @@ TranzitVZ će potpuno digitalizirati poslovanje, što će ubrzati procese poput 
 ## 1.4. Reference
 1. “830-1998 - IEEE Recommended Practice for Software Requirements Specifications.” IEEE, 1998.
 [Online]. Available: http://ieeexplore.ieee.org/servlet/opac?punumber=5841
+2. Korisnički zahtjevi - Gradski prijevoz, 2024, [Online]. Available: https://elf.foi.hr/mod/resource/view.php?id=88339
+
+## 1.5. Struktura dokumenta
