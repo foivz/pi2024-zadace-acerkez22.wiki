@@ -160,3 +160,5 @@ Nema nefunkcionalnih zahtjeva za performanse softvera.
 * **NFZ-4** - Sustav će osigurati sigurnost korisnika pri plaćanju karticom ili beskontaktnim plaćanjem.
 ## 4.6. Ostalo
 Nema dodatnih nefunkcionalnih zahtjeva.
+
+# 5. Skice zaslona
