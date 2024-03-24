@@ -45,4 +45,4 @@ Naručitelji softverskog rješenja očekuju sljedeće funkcije:
 * Očitavanje karte preko čitača pri ulasku u autobus
 
 ## 2.3. Karakteristike korisnika
-
+Korisnici TranzitVZ-a će biti zaposlenici firme Gradski autobusi Varaždin te putnici. Putnici će interakciju sa softverskim rješenjem imati preko kioska na autobusnoj stanici, i kao takvi će imati ulogu *putnik*. Putnicima je dozvoljen pregled autobusnih linija i voznog reda te kupnje autobusne karte. Zaposlenici će imati ulogu *zaposlenik* koja će omogućiti administrativne funkcije spomenute u prošlom potpoglavlju (definiranje informacija, prikaz i ispis informacija, lociranje autobusa). Zaposlenici su računalno pismeni, a računalna pismenost kod putnika se razlikuje, i očekuje se da velik broj putnika ima nisku razinu računalne pismenosti.
