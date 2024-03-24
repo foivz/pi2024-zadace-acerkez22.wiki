@@ -28,3 +28,21 @@ U poglavlju 4 definiramo nefunkcionalne zahtjeve za TranzitVZ koji će se korist
 U poglavlju 5 skiciramo grafičko sučelje rješenja kako bi vizualizirali funkcije TranzitVZ-a.
 
 # 2. Općeniti opis
+
+## 2.1. Perspektiva proizvoda
+TranzitVZ je samostalno softversko rješenje namijenjeno za digitalizaciju poslovanja. Softversko rješenje će imati aplikaciju koja će se koristiti preko računala. TranzitVZ nema drugih ovisnosti i potpuno je samostalan.
+
+## 2.2. Funkcije proizvoda
+Naručitelji softverskog rješenja očekuju sljedeće funkcije:
+* Definiranje vozila u voznom parku
+* Definiranje autobusnih stanica
+* Definiranje voznih linija i voznog reda
+* Prikaz definiranih voznih linija i voznog reda
+* Lociranje pojedinih autobusa
+* Ispis informacija o voznom parku, stanicama, linijama i voznom redu
+* Detaljan prikaz voznih linija na autobusnoj stanici
+* Kupnja autobusne karte preko kioska na autobusnoj stanici
+* Očitavanje karte preko čitača pri ulasku u autobus
+
+## 2.3. Karakteristike korisnika
+
