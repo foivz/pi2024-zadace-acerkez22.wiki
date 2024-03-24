@@ -27,4 +27,4 @@ U poglavlju 4 definiramo nefunkcionalne zahtjeve za TranzitVZ koji će se korist
 
 U poglavlju 5 skiciramo grafičko sučelje rješenja kako bi vizualizirali funkcije TranzitVZ-a.
 
-### 2. Općeniti opis
+# 2. Općeniti opis
