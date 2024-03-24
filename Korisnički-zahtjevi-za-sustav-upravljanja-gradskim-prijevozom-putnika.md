@@ -145,3 +145,18 @@ U narednim verzijama su planirani ostali zahtjevi:
 * **FZ-6** - Sustav će omogućiti lociranje pojedinih autobusa.
 
 # 4. Nefunkcionalni zahtjevi
+## 4.1. Izgled softvera
+**NFZ-1** - Sustav će imati formalan, korporativan stil.
+**NFZ-2** - Sustav će koristiti primarno žutu i bijele boju u sučelju.
+
+## 4.2. Upotrebljivost softvera
+Nema nefunkcionalnih zahtjeva za upotrebljivost softvera.
+
+## 4.3. Performanse softvera
+Nema nefunkcionalnih zahtjeva za performanse softvera.
+## 4.4. Izvođenje softvera i okruženje
+**NFZ-3** - Sustav će raditi na operacijskom sustavu Windows 10 ili novije.
+## 4.5. Sigurnost i privatnost
+**NFZ-4** - Sustav će osigurati sigurnost korisnika pri plaćanju karticom ili beskontaktnim plaćanjem.
+## 4.6. Ostalo
+Nema dodatnih nefunkcionalnih zahtjeva.
