@@ -61,8 +61,8 @@ Nije potrebno navesti dodatne aspekte softverskog rješenja.
 **Identifikator**|**FZ-1**
 -|-
 **Zahtjev**| Sustav će diferencirati zaposlenike od putnika.
-**Obrazloženje**| Kako bi omogućili samo zaposlenicima da izmjenjuju podatke poput voznih linija i voznog reda,<br> potrebno je diferencirati zaposlenike od putnika tako što će zaposlenici unositi svoje korisničke podatke,<br>dok će na kiosku biti ograničene opcije putnicima.
-**Način provjere**| Unosom ispravnih korisničkih podataka u sustav zaposlenici bi trebali biti uspješno autentificirani.<br>Na kiosku nema autentifikacije, jer bi trebao biti uključen "guest" račun koji bi trebao imati ograničene opcije<br> za putnike.
+**Obrazloženje**| Kako bi omogućili samo zaposlenicima da izmjenjuju podatke poput voznih linija i voznog reda, potrebno je diferencirati zaposlenike od putnika tako što će zaposlenici unositi svoje korisničke podatke, dok će na kiosku biti ograničene opcije putnicima.
+**Način provjere**| Unosom ispravnih korisničkih podataka u sustav zaposlenici bi trebali biti uspješno autentificirani. Na kiosku nema autentifikacije, jer bi trebao biti uključen "guest" račun koji bi trebao imati ograničene opcije za putnike.
 **Prioritet [1-5]**| 1
 **Izvor**| Gradski autobus Varaždin
 
@@ -77,23 +77,23 @@ Nije potrebno navesti dodatne aspekte softverskog rješenja.
 **Identifikator**|**FZ-3**
 -|-
 **Zahtjev**| Sustav će omogućiti ispis informacija o voznom parku, stanicama, linijama i voznom redu.
-**Obrazloženje**| Zaposlenicima je na sastancima često potrebno vidjeti navedene informacije, pa bi zaposlenik trebao imati mogućnost<br> ispisati ispis informacija o voznom parku, stanicama, linijama i voznom redu na papir.
-**Način provjere**| Pri pokušaju ispisa podataka, sustav bi trebao prikazati prozor s traženim informacijama ili ispisati na papir pomoću <br> pisača, ovisno o odabiru zaposlenika.
+**Obrazloženje**| Zaposlenicima je na sastancima često potrebno vidjeti navedene informacije, pa bi zaposlenik trebao imati mogućnost ispisati ispis informacija o voznom parku, stanicama, linijama i voznom redu na papir.
+**Način provjere**| Pri pokušaju ispisa podataka, sustav bi trebao prikazati prozor s traženim informacijama ili ispisati na papir pomoću pisača, ovisno o odabiru zaposlenika.
 **Prioritet [1-5]**| 1
 **Izvor**| Gradski autobus Varaždin
 
 **Identifikator**|**FZ-4**
 -|-
 **Zahtjev**| Sustav će omogućiti prikaz statističkih podataka o prosječnom kašnjenju autobusa u posljednjih 30 dana.
-**Obrazloženje**| Kako bi identificirali probleme i poboljšali uslugu prijevoza, zaposlenicima je potrebno vidjeti podatke o prosječnim<br> kašnjenjima autobusa na određenim linijama.
-**Način provjere**| Sustav bi trebao prikupiti informacije o planiranom vremenu dolaska i stvarnom vremenu dolaska autobusa u posljednjih<br> 30 dana i prikazati te informacije zaposleniku.
+**Obrazloženje**| Kako bi identificirali probleme i poboljšali uslugu prijevoza, zaposlenicima je potrebno vidjeti podatke o prosječnim kašnjenjima autobusa na određenim linijama.
+**Način provjere**| Sustav bi trebao prikupiti informacije o planiranom vremenu dolaska i stvarnom vremenu dolaska autobusa u posljednjih 30 dana i prikazati te informacije zaposleniku.
 **Prioritet [1-5]**| 3
 **Izvor**| Gradski autobus Varaždin
 
 **Identifikator**|**FZ-5**
 -|-
 **Zahtjev**| Sustav će omogućiti stvaranje izvještaja o prihodima od kupnje karata u posljednjih 30 dana.
-**Obrazloženje**| Zaposlenicima je potrebno pratiti prodaju karata i poslovanje, stoga sustav mora biti u mogućnosti generirati izvještaj<br> o prodaji karata u posljednjih 30 dana.
+**Obrazloženje**| Zaposlenicima je potrebno pratiti prodaju karata i poslovanje, stoga sustav mora biti u mogućnosti generirati izvještaj o prodaji karata u posljednjih 30 dana.
 **Način provjere**| Sustav bi trebao automatski generirati izvještaj na kraju svakog mjeseca o broju prodanih karata i ostvarenom prihodu.
 **Prioritet [1-5]**| 1
 **Izvor**| Gradski autobus Varaždin
@@ -101,7 +101,7 @@ Nije potrebno navesti dodatne aspekte softverskog rješenja.
 **Identifikator**|**FZ-6**
 -|-
 **Zahtjev**| Sustav će omogućiti lociranje pojedinih autobusa.
-**Obrazloženje**| Iz sigurnosnih i logističkih razloga, zaposlenicima je potrebna mogućnost da vide gdje se pojedini autobus nalazi. To<br> će se ostvariti pomoću GPS uređaja u autobusu koji će periodično slati podatke o lokaciji u sustav, ili kada stigne na stanicu.
+**Obrazloženje**| Iz sigurnosnih i logističkih razloga, zaposlenicima je potrebna mogućnost da vide gdje se pojedini autobus nalazi. To će se ostvariti pomoću GPS uređaja u autobusu koji će periodično slati podatke o lokaciji u sustav, ili kada stigne na stanicu.
 **Način provjere**| Sustav bi trebao povremeno primati podatke o lokaciji od GPS uređaja, ili kada autobus stigne na stanicu.
 **Prioritet [1-5]**| 2
 **Izvor**| Gradski autobus Varaždin
@@ -109,15 +109,15 @@ Nije potrebno navesti dodatne aspekte softverskog rješenja.
 **Identifikator**|**FZ-7**
 -|-
 **Zahtjev**| Sustav će omogućiti kupnju karata putnicima preko kioska na autobusnoj stanici.
-**Obrazloženje**| Kako bi se ubrzalo ukrcavanje na autobus, putnicima će biti omogućena kupnja autobusne karte na kiosku umjesto<br> od vozača autobusa.
-**Način provjere**| Nakon što putnik odabere voznu liniju i izvrši plaćenje gotovinom, karticom ili beskontaktnim plaćanjem, kiosk bi<br> trebao putniku ispisati kartu i račun.
+**Obrazloženje**| Kako bi se ubrzalo ukrcavanje na autobus, putnicima će biti omogućena kupnja autobusne karte na kiosku umjesto od vozača autobusa.
+**Način provjere**| Nakon što putnik odabere voznu liniju i izvrši plaćenje gotovinom, karticom ili beskontaktnim plaćanjem, kiosk bi trebao putniku ispisati kartu i račun.
 **Prioritet [1-5]**| 1
 **Izvor**| Gradski autobus Varaždin
 
 **Identifikator**|**FZ-8**
 -|-
 **Zahtjev**| Sustav će putnicima omogućiti prikaz informacija o voznom redu i voznim linijama preko kioska.
-**Obrazloženje**| Kako bi se putnici lakše snašli, ili ako su im potrebne informacije kojim autobusom doći do željenog odredišta, pomoću<br> kioska će moći vidjeti željenje informacije odabirom odredišta.
+**Obrazloženje**| Kako bi se putnici lakše snašli, ili ako su im potrebne informacije kojim autobusom doći do željenog odredišta, pomoću kioska će moći vidjeti željenje informacije odabirom odredišta.
 **Način provjere**| Nakon što putnik odabere odredište, trebale bi se prikazati informacije koji autobus ondje ide i kada.
 **Prioritet [1-5]**| 1
 **Izvor**| Gradski autobus Varaždin
@@ -125,7 +125,7 @@ Nije potrebno navesti dodatne aspekte softverskog rješenja.
 **Identifikator**|**FZ-9**
 -|-
 **Zahtjev**| Sustav će putnicima omogućiti očitavanje karte pomoću čitača na ulazu u autobus.
-**Obrazloženje**| Kako bi se dalje ubrzao proces ukrcavanja u autobus, putnici će sami očitati kartu pomoću čitača, tako da vozač nema potrebu<br> to sam činiti. Ovo će također omogućiti zaposlenicima da prate koliko se putnika nalazi u autobusu. Kako bi evidentirali da je<br>putnik izašao iz autobusa, putnik mora opet očitati kartu pri izlasku iz autobusa.
+**Obrazloženje**| Kako bi se dalje ubrzao proces ukrcavanja u autobus, putnici će sami očitati kartu pomoću čitača, tako da vozač nema potrebu to sam činiti. Ovo će također omogućiti zaposlenicima da prate koliko se putnika nalazi u autobusu. Kako bi evidentirali da je putnik izašao iz autobusa, putnik mora opet očitati kartu pri izlasku iz autobusa.
 **Način provjere**| Sustav bi trebao primiti informaciju kada putnik očita kartu, s brojem karte i vremenom ulaska, te isto pri izlazu iz autobusa.
 **Prioritet [1-5]**| 1
 **Izvor**| Gradski autobus Varaždin
