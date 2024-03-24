@@ -19,3 +19,12 @@ TranzitVZ će potpuno digitalizirati poslovanje, što će ubrzati procese poput 
 2. Korisnički zahtjevi - Gradski prijevoz, 2024, [Online]. Available: https://elf.foi.hr/mod/resource/view.php?id=88339
 
 ## 1.5. Struktura dokumenta
+U poglavlju 2 ćemo sažeto objasniti funkcionalnosti TranzitVZ-a, karakteristike ciljanih korisnika, te ograničenja koja mogu utjecati na softver.
+
+U poglavlju 3 definiramo funkcionalne zahtjeve za TranzitVZ na način da dizajneri i programeri mogu početi s osmišljavanjem i implementacijom rješenja.
+
+U poglavlju 4 definiramo nefunkcionalne zahtjeve za TranzitVZ koji će se koristiti prilikom izrade rješenja.
+
+U poglavlju 5 skiciramo grafičko sučelje rješenja kako bi vizualizirali funkcije TranzitVZ-a.
+
+### 2. Općeniti opis
