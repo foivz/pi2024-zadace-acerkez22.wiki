@@ -1,7 +1,7 @@
 # 1. Uvod
 
 ## 1.1. Svrha
-Svrha ovog dokumenta je specifikacija korisničkih zahtjeva za softversko rješenje namijenjeno za korištenje od strane zaposlenika Gradski autobus Varaždin kako bi se provela digitalizacija poslovanja firme. Dokument je namijenjen dizajnerima i programerima koji će izraditi softversko rješenje, ali i naručiteljima softvera (Gradski autobus Varaždin) kako bi provjerili jesu li ispunjeni zahtjevi.
+Svrha ovog dokumenta je specifikacija korisničkih zahtjeva za softversko rješenje namijenjeno za korištenje od strane zaposlenika Gradski autobus Varaždin kako bi se provela digitalizacija poslovanja firme. Dokument je namijenjen dizajnerima i programerima koji će izraditi softversko rješenje, ali i naručiteljima softvera (Gradski autobus Varaždin) kako bi dali povratnu informaciju u slučaju potrebnih izmjena.
 
 ## 1.2. Opseg
 Gradski autobusi Varaždin svakodnevno prevoze velik broj putnika koji se oslanjaju na njihove usluge, međutim, poslovanje se trenutno vodi na papiru što usporava poslovne procese. Radi poboljšanja poslovnih procesa i održavanja visoke kvalitete usluga prijevoza predlaže se izrada novog softverskog rješenja koje ćemo nazvati TranzitVZ. 
