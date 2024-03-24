@@ -130,7 +130,7 @@ Nije potrebno navesti dodatne aspekte softverskog rješenja.
 **Prioritet [1-5]**| 1
 **Izvor**| Gradski autobus Varaždin
 
-** 3.1. Dinamika realizacije zahtjeva
+## 3.1. Dinamika realizacije zahtjeva
 U inicijalnoj verziji TranzitVZ-a biti će implementirani zahtjevi najvišeg prioriteta, a to su:
 * **FZ-1** - Sustav će diferencirati zaposlenike od putnika.
 * **FZ-2** - Sustav će omogućiti definiranje informacija od strane zaposlenika.
@@ -144,4 +144,4 @@ U narednim verzijama su planirani ostali zahtjevi:
 * **FZ-4** - Sustav će omogućiti prikaz statističkih podataka o prosječnom kašnjenju autobusa u posljednjih 30 dana.
 * **FZ-6** - Sustav će omogućiti lociranje pojedinih autobusa.
 
-* 4. Nefunkcionalni zahtjevi
+# 4. Nefunkcionalni zahtjevi
