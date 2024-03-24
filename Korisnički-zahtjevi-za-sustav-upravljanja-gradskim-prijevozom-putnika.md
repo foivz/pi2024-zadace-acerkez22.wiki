@@ -141,3 +141,7 @@ U inicijalnoj verziji TranzitVZ-a biti će implementirani zahtjevi najvišeg pri
 * **FZ-9** - Sustav će putnicima omogućiti očitavanje karte pomoću čitača na ulazu u autobus.
 
 U narednim verzijama su planirani ostali zahtjevi:
+* **FZ-4** - Sustav će omogućiti prikaz statističkih podataka o prosječnom kašnjenju autobusa u posljednjih 30 dana.
+* **FZ-6** - Sustav će omogućiti lociranje pojedinih autobusa.
+
+* 4. Nefunkcionalni zahtjevi
