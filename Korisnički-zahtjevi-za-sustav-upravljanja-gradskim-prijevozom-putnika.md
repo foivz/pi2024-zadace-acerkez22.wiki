@@ -68,7 +68,7 @@ Nije potrebno navesti dodatne aspekte softverskog rješenja.
 
 **Identifikator**|**FZ-2**
 -|-
-**Zahtjev**| Sustav će omogućiti definiranje informacija od strane zaposlenika.
+**Zahtjev**| Sustav će omogućiti definiranje vozila u voznom parku, autobusnih stanica, voznih linija i voznog reda od strane zaposlenika.
 **Obrazloženje**| S obzirom da je potrebno izmijeniti ili dodati informacije poput vozila u voznom parku, autobusnih stanica, voznih linija i voznog reda, sustav će omogućiti zaposlenicima da mijenaju ove informacije po potrebi.
 **Način provjere**| Pri pokušaju izmjene ili dodatka podataka, promjene bi trebale biti vidljive zaposleniku.
 **Prioritet [1-5]**| 1
