@@ -100,8 +100,8 @@ Nije potrebno navesti dodatne aspekte softverskog rješenja.
 
 **Identifikator**|**FZ-6**
 -|-
-**Zahtjev**| Sustav će omogućiti lociranje pojedinih autobusa.
-**Obrazloženje**| Iz sigurnosnih i logističkih razloga, zaposlenicima je potrebna mogućnost da vide gdje se pojedini autobus nalazi. To će se ostvariti pomoću GPS uređaja u autobusu koji će periodično slati podatke o lokaciji u sustav, ili kada stigne na stanicu.
+**Zahtjev**| Sustav će omogućiti lociranje autobusa.
+**Obrazloženje**| Iz sigurnosnih i logističkih razloga, zaposlenicima je potrebna mogućnost da vide gdje se autobusi nalaze. To će se ostvariti pomoću GPS uređaja u autobusu koji će periodično slati podatke o lokaciji u sustav, ili kada stigne na stanicu.
 **Način provjere**| Sustav bi trebao povremeno primati podatke o lokaciji od GPS uređaja, ili kada autobus stigne na stanicu.
 **Prioritet [1-5]**| 2
 **Izvor**| Gradski autobus Varaždin
