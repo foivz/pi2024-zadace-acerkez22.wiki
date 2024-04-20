@@ -19,11 +19,9 @@
 
 ## 4. [Nefunkcionalni zahtjevi](https://github.com/foivz/pi2024-zadace-acerkez22/wiki/Korisni%C4%8Dki-zahtjevi-za-sustav-upravljanja-gradskim-prijevozom-putnika#4-nefunkcionalni-zahtjevi)
 * ### [Izgled softvera](https://github.com/foivz/pi2024-zadace-acerkez22/wiki/Korisni%C4%8Dki-zahtjevi-za-sustav-upravljanja-gradskim-prijevozom-putnika#41-izgled-softvera)
-* ### [Upotrebljivost softvera](https://github.com/foivz/pi2024-zadace-acerkez22/wiki/Korisni%C4%8Dki-zahtjevi-za-sustav-upravljanja-gradskim-prijevozom-putnika#42-upotrebljivost-softvera)
-* ### [Performanse softvera](https://github.com/foivz/pi2024-zadace-acerkez22/wiki/Korisni%C4%8Dki-zahtjevi-za-sustav-upravljanja-gradskim-prijevozom-putnika#43-performanse-softvera)
 * ### [Izvođenje softvera i okruženje](https://github.com/foivz/pi2024-zadace-acerkez22/wiki/Korisni%C4%8Dki-zahtjevi-za-sustav-upravljanja-gradskim-prijevozom-putnika#44-izvo%C4%91enje-softvera-i-okru%C5%BEenje)
 * ### [Sigurnost i privatnost](https://github.com/foivz/pi2024-zadace-acerkez22/wiki/Korisni%C4%8Dki-zahtjevi-za-sustav-upravljanja-gradskim-prijevozom-putnika#45-sigurnost-i-privatnost)
-* ### [Ostalo](https://github.com/foivz/pi2024-zadace-acerkez22/wiki/Korisni%C4%8Dki-zahtjevi-za-sustav-upravljanja-gradskim-prijevozom-putnika#46-ostalo)
+
 
 ## 5. [Skice zaslona](https://github.com/foivz/pi2024-zadace-acerkez22/wiki/Korisni%C4%8Dki-zahtjevi-za-sustav-upravljanja-gradskim-prijevozom-putnika#5-skice-zaslona)
 * ### [Skica zaslona za prijavu zaposlenika u sustav](https://github.com/foivz/pi2024-zadace-acerkez22/wiki/Korisni%C4%8Dki-zahtjevi-za-sustav-upravljanja-gradskim-prijevozom-putnika#51-skica-zaslona-za-prijavu-zaposlenika-u-sustav)
