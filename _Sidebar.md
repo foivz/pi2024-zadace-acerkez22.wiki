@@ -28,3 +28,5 @@
 * ### [Skica zaslona za prijavu zaposlenika u sustav](https://github.com/foivz/pi2024-zadace-acerkez22/wiki/Korisni%C4%8Dki-zahtjevi-za-sustav-upravljanja-gradskim-prijevozom-putnika#51-skica-zaslona-za-prijavu-zaposlenika-u-sustav)
 * ### [Skica zaslona za prikaz i izmjenu voznog reda](https://github.com/foivz/pi2024-zadace-acerkez22/wiki/Korisni%C4%8Dki-zahtjevi-za-sustav-upravljanja-gradskim-prijevozom-putnika#52-skica-zaslona-za-prikaz-i-izmjenu-voznog-reda)
 * ### [Skica zaslona za praćenje lokacije autobusa](https://github.com/foivz/pi2024-zadace-acerkez22/wiki/Korisni%C4%8Dki-zahtjevi-za-sustav-upravljanja-gradskim-prijevozom-putnika#53-skica-zaslona-za-pra%C4%87enje-lokacije-autobusa)
+
+# Specifikacija dizajna programskog proizvoda TranzitVZ
