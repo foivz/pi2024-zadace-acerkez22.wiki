@@ -37,7 +37,7 @@
 * ### [Dijagram slijeda UC1](https://github.com/foivz/pi2024-zadace-acerkez22/wiki/2.-Specifikacija-dizajna-programskog-proizvoda-TranzitVZ#223-dijagram-slijeda-uc1)
 * ### [Dijagram aktivnosti UC1](https://github.com/foivz/pi2024-zadace-acerkez22/wiki/2.-Specifikacija-dizajna-programskog-proizvoda-TranzitVZ#224-dijagram-aktivnosti-uc1)
 * ### [Dijagram klasa UC1](https://github.com/foivz/pi2024-zadace-acerkez22/wiki/2.-Specifikacija-dizajna-programskog-proizvoda-TranzitVZ#225-dijagram-klasa-uc1)
-## 2.3. [Specifikacija slučaja korištenja "Prikaz statističkih podataka"](https://github.com/foivz/pi2024-zadace-acerkez22/wiki/2.-Specifikacija-dizajna-programskog-proizvoda-TranzitVZ#23-specifikacija-slu%C4%8Daja-kori%C5%A1tenja-prikaz-statisti%C4%8Dkih-podataka)
+## 2.3. [Specifikacija slučaja korištenja "Prikaz statističkih podataka o kašnjenju"](https://github.com/foivz/pi2024-zadace-acerkez22/wiki/2.-Specifikacija-dizajna-programskog-proizvoda-TranzitVZ#23-specifikacija-slu%C4%8Daja-kori%C5%A1tenja-prikaz-statisti%C4%8Dkih-podataka-o-ka%C5%A1njenju)
 * ### [Detaljna specifikacija UC2](https://github.com/foivz/pi2024-zadace-acerkez22/wiki/2.-Specifikacija-dizajna-programskog-proizvoda-TranzitVZ#231-detaljna-specifikacija-uc2)
 * ### [Skice ekrana uključenih u UC2](https://github.com/foivz/pi2024-zadace-acerkez22/wiki/2.-Specifikacija-dizajna-programskog-proizvoda-TranzitVZ#232-skice-ekrana-uklju%C4%8Denih-u-uc2)
 * ### [Dijagram slijeda UC2](https://github.com/foivz/pi2024-zadace-acerkez22/wiki/2.-Specifikacija-dizajna-programskog-proizvoda-TranzitVZ#233-dijagram-slijeda-uc2)
