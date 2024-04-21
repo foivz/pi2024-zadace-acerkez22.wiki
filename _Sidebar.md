@@ -30,5 +30,5 @@
 * ### [Skica zaslona za praćenje lokacije autobusa](https://github.com/foivz/pi2024-zadace-acerkez22/wiki/Korisni%C4%8Dki-zahtjevi-za-sustav-upravljanja-gradskim-prijevozom-putnika#53-skica-zaslona-za-pra%C4%87enje-lokacije-autobusa)
 
 # [Specifikacija dizajna programskog proizvoda TranzitVZ](https://github.com/foivz/pi2024-zadace-acerkez22/wiki/2.-Specifikacija-dizajna-programskog-proizvoda-TranzitVZ)
-## 2.1. [Opis slučajeva korištenja](https://github.com/foivz/pi2024-zadace-acerkez22/wiki/Korisni%C4%8Dki-zahtjevi-za-sustav-upravljanja-gradskim-prijevozom-putnika#1-uvod)
-* ### [Svrha](https://github.com/foivz/pi2024-zadace-acerkez22/wiki/Korisni%C4%8Dki-zahtjevi-za-sustav-upravljanja-gradskim-prijevozom-putnika#11-svrha)
+## 2.1. [Opis slučajeva korištenja](https://github.com/foivz/pi2024-zadace-acerkez22/wiki/1.-Korisni%C4%8Dki-zahtjevi-za-sustav-upravljanja-gradskim-prijevozom-putnika#21-perspektiva-proizvoda)
+## 2.2. [Specifikacija slučaja korištenja "Definiranje informacija"]
