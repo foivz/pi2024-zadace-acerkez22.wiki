@@ -30,7 +30,7 @@
 * ### [Skica zaslona za praćenje lokacije autobusa](https://github.com/foivz/pi2024-zadace-acerkez22/wiki/Korisni%C4%8Dki-zahtjevi-za-sustav-upravljanja-gradskim-prijevozom-putnika#53-skica-zaslona-za-pra%C4%87enje-lokacije-autobusa)
 
 # [Specifikacija dizajna programskog proizvoda TranzitVZ](https://github.com/foivz/pi2024-zadace-acerkez22/wiki/2.-Specifikacija-dizajna-programskog-proizvoda-TranzitVZ)
-## 2.1. [Opis slučajeva korištenja](https://github.com/foivz/pi2024-zadace-acerkez22/wiki/1.-Korisni%C4%8Dki-zahtjevi-za-sustav-upravljanja-gradskim-prijevozom-putnika#21-perspektiva-proizvoda)
+## 2.1. [Opis slučajeva korištenja](https://github.com/foivz/pi2024-zadace-acerkez22/wiki/2.-Specifikacija-dizajna-programskog-proizvoda-TranzitVZ#21-opis-slu%C4%8Dajeva-kori%C5%A1tenja)
 ## 2.2. [Specifikacija slučaja korištenja "Definiranje informacija"](https://github.com/foivz/pi2024-zadace-acerkez22/wiki/2.-Specifikacija-dizajna-programskog-proizvoda-TranzitVZ#22-specifikacija-slu%C4%8Daja-kori%C5%A1tenja-definiranje-informacija)
 * ### [Detaljna specifikacija UC1](https://github.com/foivz/pi2024-zadace-acerkez22/wiki/2.-Specifikacija-dizajna-programskog-proizvoda-TranzitVZ#221-detaljna-specifikacija-uc1)
 * ### [Skice ekrana uključenih u UC1](https://github.com/foivz/pi2024-zadace-acerkez22/wiki/2.-Specifikacija-dizajna-programskog-proizvoda-TranzitVZ#222-skice-ekrana-uklju%C4%8Denih-u-uc1)
