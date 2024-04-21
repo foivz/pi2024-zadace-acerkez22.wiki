@@ -31,4 +31,17 @@
 
 # [Specifikacija dizajna programskog proizvoda TranzitVZ](https://github.com/foivz/pi2024-zadace-acerkez22/wiki/2.-Specifikacija-dizajna-programskog-proizvoda-TranzitVZ)
 ## 2.1. [Opis slučajeva korištenja](https://github.com/foivz/pi2024-zadace-acerkez22/wiki/1.-Korisni%C4%8Dki-zahtjevi-za-sustav-upravljanja-gradskim-prijevozom-putnika#21-perspektiva-proizvoda)
-## 2.2. [Specifikacija slučaja korištenja "Definiranje informacija"]
+## 2.2. [Specifikacija slučaja korištenja "Definiranje informacija"](https://github.com/foivz/pi2024-zadace-acerkez22/wiki/2.-Specifikacija-dizajna-programskog-proizvoda-TranzitVZ#22-specifikacija-slu%C4%8Daja-kori%C5%A1tenja-definiranje-informacija)
+* ### [Detaljna specifikacija UC1](https://github.com/foivz/pi2024-zadace-acerkez22/wiki/2.-Specifikacija-dizajna-programskog-proizvoda-TranzitVZ#221-detaljna-specifikacija-uc1)
+* ### [Skice ekrana uključenih u UC1](https://github.com/foivz/pi2024-zadace-acerkez22/wiki/2.-Specifikacija-dizajna-programskog-proizvoda-TranzitVZ#222-skice-ekrana-uklju%C4%8Denih-u-uc1)
+* ### [Dijagram slijeda UC1](https://github.com/foivz/pi2024-zadace-acerkez22/wiki/2.-Specifikacija-dizajna-programskog-proizvoda-TranzitVZ#223-dijagram-slijeda-uc1)
+* ### [Dijagram aktivnosti UC1](https://github.com/foivz/pi2024-zadace-acerkez22/wiki/2.-Specifikacija-dizajna-programskog-proizvoda-TranzitVZ#224-dijagram-aktivnosti-uc1)
+* ### [Dijagram klasa UC1](https://github.com/foivz/pi2024-zadace-acerkez22/wiki/2.-Specifikacija-dizajna-programskog-proizvoda-TranzitVZ#225-dijagram-klasa-uc1)
+## 2.3. [Specifikacija slučaja korištenja "Prikaz statističkih podataka"](https://github.com/foivz/pi2024-zadace-acerkez22/wiki/2.-Specifikacija-dizajna-programskog-proizvoda-TranzitVZ#23-specifikacija-slu%C4%8Daja-kori%C5%A1tenja-prikaz-statisti%C4%8Dkih-podataka)
+* ### [Detaljna specifikacija UC2](https://github.com/foivz/pi2024-zadace-acerkez22/wiki/2.-Specifikacija-dizajna-programskog-proizvoda-TranzitVZ#231-detaljna-specifikacija-uc2)
+* ### [Skice ekrana uključenih u UC2](https://github.com/foivz/pi2024-zadace-acerkez22/wiki/2.-Specifikacija-dizajna-programskog-proizvoda-TranzitVZ#232-skice-ekrana-uklju%C4%8Denih-u-uc2)
+* ### [Dijagram slijeda UC2](https://github.com/foivz/pi2024-zadace-acerkez22/wiki/2.-Specifikacija-dizajna-programskog-proizvoda-TranzitVZ#233-dijagram-slijeda-uc2)
+* ### [Dijagram aktivnosti UC2](https://github.com/foivz/pi2024-zadace-acerkez22/wiki/2.-Specifikacija-dizajna-programskog-proizvoda-TranzitVZ#234-dijagram-aktivnosti-uc2)
+* ### [Dijagram klasa UC2](https://github.com/foivz/pi2024-zadace-acerkez22/wiki/2.-Specifikacija-dizajna-programskog-proizvoda-TranzitVZ#235-dijagram-klasa-uc2)
+## 2.4. [Kompletan dijagram klasa](https://github.com/foivz/pi2024-zadace-acerkez22/wiki/2.-Specifikacija-dizajna-programskog-proizvoda-TranzitVZ#24-kompletan-dijagram-klasa)
+## 2.5. [Kompletan model podataka (ERA dijagram)](https://github.com/foivz/pi2024-zadace-acerkez22/wiki/2.-Specifikacija-dizajna-programskog-proizvoda-TranzitVZ#25-kompletan-model-podataka-era-dijagram)
